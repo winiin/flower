@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Who needs flowers?</title>
+  <meta name="theme-color" content="#080b09" />
+  <title>A little bouquet for you</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
@@ -11,30 +12,31 @@
 </head>
 <body>
   <div class="grain"></div>
-  <header class="topbar">
-    <span class="mark"><i></i> DIGITAL GARDEN</span>
-    <span class="top-note">A little piece of code, a little piece of magic</span>
-    <button id="replay" class="replay"><span>↻</span> REPLAY</button>
-  </header>
 
   <main>
-    <section class="intro">
-      <p class="eyebrow"><span></span> GROWN WITH JAVASCRIPT</p>
-      <h1>Who needs flowers<br>when you can <em>code</em> them?</h1>
-      <p class="sub">A bouquet that blooms one line at a time.</p>
+    <section class="gift-screen" id="giftScreen">
+      <div class="tiny-orbit orbit-one"></div>
+      <div class="tiny-orbit orbit-two"></div>
+      <p class="eyebrow"><span></span> A SMALL SURPRISE <span></span></p>
+      <h1>A little bouquet<br><em>for you.</em></h1>
+      <p class="gift-note">A little something, made just for you.</p>
+      <button id="openGift" class="open-gift">Open your gift <span>↗</span></button>
+      <div class="bottom-note">MADE WITH A LITTLE BIT OF CODE <b>✳</b> AND A LOT OF HEART</div>
     </section>
 
-    <section class="garden" aria-label="An animated digital flower bouquet">
-      <div class="glow"></div>
-      <canvas id="garden"></canvas>
-      <div class="ground"></div>
-      <div class="garden-caption"><span>FIG. 01</span><span>THE DIGITAL BOUQUET</span><span>MADE TO BLOOM</span></div>
+    <section class="garden-screen" id="gardenScreen" aria-label="A field of animated flowers">
+      <div class="garden-heading">
+        <span class="eyebrow"><span></span> JUST FOR YOU</span>
+        <p>an online gift / bouquet that I can give you</p>
+      </div>
+      <div class="field-wrap">
+        <div class="field-glow"></div>
+        <canvas id="garden"></canvas>
+        <div class="field-horizon"></div>
+      </div>
+      <button id="replay" class="replay">↻ &nbsp; Watch it bloom again</button>
+      <div class="signature">A LITTLE GIFT FROM ME TO YOU</div>
     </section>
-
-    <footer>
-      <span>NO WATER NEEDED <b>✳</b> JUST A LITTLE CURIOSITY</span>
-      <span class="status"><i></i> BLOOMING</span>
-    </footer>
   </main>
   <script src="script.js"></script>
 </body>
